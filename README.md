@@ -52,9 +52,6 @@ In simple terms, **WordPress.com** is like renting a fully managed apartment—y
 * **News Portals:** Major publications such as *The New Yorker* and *TechCrunch* use WordPress for publishing.
 * **Educational & Nonprofits:** Schools and NGOs leverage WordPress for community engagement and event management.
 ---
-Perfect 👏 — let’s continue step by step.
-Here’s **Section 2: System Requirements** (Page 2) — it covers everything you need before installing WordPress.
-
 ---
 
 ## **2. System Requirements**
